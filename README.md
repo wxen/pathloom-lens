@@ -1,7 +1,9 @@
 # Pathloom Lens
 
-研究客户端、操作系统与浏览器的权限边界，核对隐私声明和可复现证据。未来可能发布经脱敏的方法说明与研究摘要。
+[简体中文](README.zh-CN.md) · [Pathloom Chain](https://github.com/wxen/pathloom-chain)
 
-**当前仅公开项目概述和许可。** 暂无公开源代码的计划，私有实现、原始资料和部署信息均保留在本地。
+Pathloom Lens studies what clients, operating systems and browsers can access. It compares documented privacy practices with reproducible observations. Future updates may include redacted methods and research summaries.
 
-网络管理组件的公开范围见 [Pathloom Chain](https://github.com/wxen/pathloom-chain)。本仓库已发布的原创内容适用 [Pathloom 非商业许可协议 1.0](LICENSE)。如需商业使用、对外提供服务或收取成本，请先联系 [wxen](https://github.com/wxen) 取得书面授权。
+**This repository contains only the project overview and license.** There are no current plans to publish the source code. Implementation files, original materials and deployment records remain private.
+
+The network management component has its own [public repository](https://github.com/wxen/pathloom-chain). Original material released here is covered by the [Pathloom Noncommercial License 1.0](LICENSE). Contact [wxen](https://github.com/wxen) for written permission before commercial use, service provision to third parties, or cost recovery.
